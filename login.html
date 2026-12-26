@@ -19,22 +19,17 @@
             }
         }
     </script>
+<link rel="stylesheet" href="css/atelier.css">
 </head>
-<body class="bg-navy-900 text-slate-50 h-screen flex items-center justify-center relative overflow-hidden">
-
-    <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-primary/20 rounded-full blur-[120px] pointer-events-none"></div>
-    <div class="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-accent/20 rounded-full blur-[120px] pointer-events-none"></div>
-
-    <div class="relative z-10 bg-navy-800/80 backdrop-blur-xl border border-white/10 p-8 rounded-2xl shadow-2xl w-full max-w-sm">
-        
-        <div class="text-center mb-6">
-            <h1 class="text-3xl font-head font-bold text-white mb-2 tracking-wide">
-                <i class="fas fa-rocket text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent mr-2"></i>FractionX
-            </h1>
-            <p class="text-slate-400 text-sm">Your gateway to fractional wealth.</p>
-        </div>
-
-        <div class="flex bg-navy-900 p-1 rounded-lg mb-6 border border-white/5">
+<body class="fx-login">
+  <aside class="login-art"><a href="landing.html"><span class="mark"></span> FractionX</a>
+    <h2>Big assets.<br><em>Smaller shares.</em></h2>
+  </aside>
+  <main class="auth">
+    <a class="mobile-logo" href="landing.html">FractionX</a>
+    <h1>Account access</h1>
+    <p>Sign in or create your FractionX account.</p>
+    <div class="flex bg-navy-900 p-1 rounded-lg mb-6 border border-white/5">
             <button onclick="switchTab('login')" id="tab-login" class="flex-1 py-2 text-[10px] font-bold rounded-md bg-navy-700 text-white shadow transition-all">
                 User
             </button>
@@ -48,7 +43,7 @@
 
         <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
             <div>
-                <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Email</label>
+                <label for="login-email" class="block text-xs font-bold text-slate-400 uppercase mb-1">Email</label>
                 <div class="relative">
                     <i class="fas fa-envelope absolute left-3 top-3 text-slate-500 text-sm"></i>
                     <input type="email" id="login-email" required placeholder="name@example.com"
@@ -57,7 +52,7 @@
             </div>
 
             <div>
-                <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Password</label>
+                <label for="login-pass" class="block text-xs font-bold text-slate-400 uppercase mb-1">Password</label>
                 <div class="relative">
                     <i class="fas fa-lock absolute left-3 top-3 text-slate-500 text-sm"></i>
                     <input type="password" id="login-pass" required placeholder="••••••••"
@@ -72,7 +67,7 @@
 
         <form id="signup-form" onsubmit="handleSignup(event)" class="space-y-4 hidden">
             <div>
-                <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Full Name</label>
+                <label for="signup-name" class="block text-xs font-bold text-slate-400 uppercase mb-1">Full Name</label>
                 <div class="relative">
                     <i class="fas fa-user absolute left-3 top-3 text-slate-500 text-sm"></i>
                     <input type="text" id="signup-name" required placeholder="e.g. Rahul Sharma"
@@ -81,7 +76,7 @@
             </div>
             
             <div>
-                <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Email</label>
+                <label for="signup-email" class="block text-xs font-bold text-slate-400 uppercase mb-1">Email</label>
                 <div class="relative">
                     <i class="fas fa-envelope absolute left-3 top-3 text-slate-500 text-sm"></i>
                     <input type="email" id="signup-email" required placeholder="name@example.com"
@@ -90,7 +85,7 @@
             </div>
 
             <div>
-                <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Set Password</label>
+                <label for="signup-pass" class="block text-xs font-bold text-slate-400 uppercase mb-1">Set Password</label>
                 <div class="relative">
                     <i class="fas fa-lock absolute left-3 top-3 text-slate-500 text-sm"></i>
                     <input type="password" id="signup-pass" required placeholder="Create a password"
@@ -106,7 +101,7 @@
         <div class="mt-6 text-center text-xs text-slate-500">
             <a href="landing.html" class="hover:text-white transition-colors">← Back to Home</a>
         </div>
-    </div>
+    </main>
 
     <script>
        const API_URL = "";
